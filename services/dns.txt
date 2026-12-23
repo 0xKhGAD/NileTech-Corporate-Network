@@ -1,0 +1,14 @@
+# DNS
+
+DNS Server:
+Server0
+
+IP Address:
+10.10.60.10
+
+DNS Record:
+
+www.niletech.local -> 10.10.60.10
+
+Purpose:
+Provides name resolution for the NileTech network.

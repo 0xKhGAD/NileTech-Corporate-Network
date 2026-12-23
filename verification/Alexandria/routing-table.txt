@@ -1,0 +1,120 @@
+==================================================
+Alexandria - Routing Table Verification
+==================================================
+
+--------------------------------------------------
+Device: Alex-Router
+Command: show ip route
+--------------------------------------------------
+     10.0.0.0/8 is variably subnetted, 26 subnets, 3 masks
+O       10.10.10.0/24 [110/66] via 10.255.0.1, 01:41:42, Serial0/0/0
+O       10.10.20.0/24 [110/66] via 10.255.0.1, 01:41:42, Serial0/0/0
+O       10.10.30.0/24 [110/66] via 10.255.0.1, 01:41:42, Serial0/0/0
+O       10.10.40.0/24 [110/66] via 10.255.0.1, 01:41:42, Serial0/0/0
+O       10.10.50.0/24 [110/66] via 10.255.0.1, 01:41:42, Serial0/0/0
+O       10.10.60.0/24 [110/66] via 10.255.0.1, 01:41:42, Serial0/0/0
+O       10.10.70.0/24 [110/66] via 10.255.0.1, 01:41:42, Serial0/0/0
+O       10.10.80.0/24 [110/66] via 10.255.0.1, 01:41:42, Serial0/0/0
+O       10.10.90.0/24 [110/66] via 10.255.0.1, 01:41:42, Serial0/0/0
+O       10.20.10.0/24 [110/2] via 10.255.2.6, 01:41:42, GigabitEthernet0/1
+                      [110/2] via 10.255.2.2, 01:41:42, GigabitEthernet0/0
+O       10.20.20.0/24 [110/2] via 10.255.2.6, 01:41:42, GigabitEthernet0/1
+                      [110/2] via 10.255.2.2, 01:41:42, GigabitEthernet0/0
+O       10.20.30.0/24 [110/2] via 10.255.2.6, 01:41:42, GigabitEthernet0/1
+                      [110/2] via 10.255.2.2, 01:41:42, GigabitEthernet0/0
+O       10.20.40.0/24 [110/2] via 10.255.2.6, 01:41:42, GigabitEthernet0/1
+                      [110/2] via 10.255.2.2, 01:41:42, GigabitEthernet0/0
+O       10.20.50.0/24 [110/2] via 10.255.2.6, 01:41:42, GigabitEthernet0/1
+                      [110/2] via 10.255.2.2, 01:41:42, GigabitEthernet0/0
+O       10.20.60.0/24 [110/2] via 10.255.2.6, 01:41:42, GigabitEthernet0/1
+                      [110/2] via 10.255.2.2, 01:41:42, GigabitEthernet0/0
+O       10.20.70.0/24 [110/2] via 10.255.2.6, 01:41:42, GigabitEthernet0/1
+                      [110/2] via 10.255.2.2, 01:41:42, GigabitEthernet0/0
+O       10.20.80.0/24 [110/2] via 10.255.2.6, 01:41:42, GigabitEthernet0/1
+                      [110/2] via 10.255.2.2, 01:41:42, GigabitEthernet0/0
+O       10.20.90.0/24 [110/2] via 10.255.2.6, 01:41:42, GigabitEthernet0/1
+                      [110/2] via 10.255.2.2, 01:41:42, GigabitEthernet0/0
+C       10.255.0.0/30 is directly connected, Serial0/0/0
+L       10.255.0.2/32 is directly connected, Serial0/0/0
+O       10.255.1.0/30 [110/65] via 10.255.0.1, 01:41:42, Serial0/0/0
+O       10.255.1.4/30 [110/65] via 10.255.0.1, 01:41:42, Serial0/0/0
+C       10.255.2.0/30 is directly connected, GigabitEthernet0/0
+L       10.255.2.1/32 is directly connected, GigabitEthernet0/0
+C       10.255.2.4/30 is directly connected, GigabitEthernet0/1
+L       10.255.2.5/32 is directly connected, GigabitEthernet0/1
+
+--------------------------------------------------
+Device: MLS1-Alex
+Command: show ip route
+--------------------------------------------------
+ 10.0.0.0/8 is variably subnetted, 23 subnets, 2 masks
+O       10.10.10.0/24 [110/67] via 10.255.2.1, 01:42:45, FastEthernet0/21
+O       10.10.20.0/24 [110/67] via 10.255.2.1, 01:42:45, FastEthernet0/21
+O       10.10.30.0/24 [110/67] via 10.255.2.1, 01:42:45, FastEthernet0/21
+O       10.10.40.0/24 [110/67] via 10.255.2.1, 01:42:45, FastEthernet0/21
+O       10.10.50.0/24 [110/67] via 10.255.2.1, 01:42:45, FastEthernet0/21
+O       10.10.60.0/24 [110/67] via 10.255.2.1, 01:42:45, FastEthernet0/21
+O       10.10.70.0/24 [110/67] via 10.255.2.1, 01:42:45, FastEthernet0/21
+O       10.10.80.0/24 [110/67] via 10.255.2.1, 01:42:45, FastEthernet0/21
+O       10.10.90.0/24 [110/67] via 10.255.2.1, 01:42:45, FastEthernet0/21
+C       10.20.10.0/24 is directly connected, Vlan10
+C       10.20.20.0/24 is directly connected, Vlan20
+C       10.20.30.0/24 is directly connected, Vlan30
+C       10.20.40.0/24 is directly connected, Vlan40
+C       10.20.50.0/24 is directly connected, Vlan50
+C       10.20.60.0/24 is directly connected, Vlan60
+C       10.20.70.0/24 is directly connected, Vlan70
+C       10.20.80.0/24 is directly connected, Vlan80
+C       10.20.90.0/24 is directly connected, Vlan90
+O       10.255.0.0/30 [110/65] via 10.255.2.1, 01:42:45, FastEthernet0/21
+O       10.255.1.0/30 [110/66] via 10.255.2.1, 01:42:45, FastEthernet0/21
+O       10.255.1.4/30 [110/66] via 10.255.2.1, 01:42:45, FastEthernet0/21
+C       10.255.2.0/30 is directly connected, FastEthernet0/21
+O       10.255.2.4/30 [110/2] via 10.20.10.2, 01:42:45, Vlan10
+                      [110/2] via 10.20.20.2, 01:42:45, Vlan20
+                      [110/2] via 10.20.30.2, 01:42:45, Vlan30
+                      [110/2] via 10.20.40.2, 01:42:45, Vlan40
+                      [110/2] via 10.20.50.2, 01:42:45, Vlan50
+                      [110/2] via 10.20.60.2, 01:42:45, Vlan60
+                      [110/2] via 10.20.70.2, 01:42:45, Vlan70
+                      [110/2] via 10.20.80.2, 01:42:45, Vlan80
+                      [110/2] via 10.20.90.2, 01:42:45, Vlan90
+                      [110/2] via 10.255.2.1, 01:42:45, FastEthernet0/21
+
+--------------------------------------------------
+Device: MLS2-Alex
+Command: show ip route
+--------------------------------------------------
+     10.0.0.0/8 is variably subnetted, 23 subnets, 2 masks
+O       10.10.10.0/24 [110/67] via 10.255.2.5, 01:43:37, FastEthernet0/21
+O       10.10.20.0/24 [110/67] via 10.255.2.5, 01:43:37, FastEthernet0/21
+O       10.10.30.0/24 [110/67] via 10.255.2.5, 01:43:37, FastEthernet0/21
+O       10.10.40.0/24 [110/67] via 10.255.2.5, 01:43:37, FastEthernet0/21
+O       10.10.50.0/24 [110/67] via 10.255.2.5, 01:43:37, FastEthernet0/21
+O       10.10.60.0/24 [110/67] via 10.255.2.5, 01:43:37, FastEthernet0/21
+O       10.10.70.0/24 [110/67] via 10.255.2.5, 01:43:37, FastEthernet0/21
+O       10.10.80.0/24 [110/67] via 10.255.2.5, 01:43:37, FastEthernet0/21
+O       10.10.90.0/24 [110/67] via 10.255.2.5, 01:43:37, FastEthernet0/21
+C       10.20.10.0/24 is directly connected, Vlan10
+C       10.20.20.0/24 is directly connected, Vlan20
+C       10.20.30.0/24 is directly connected, Vlan30
+C       10.20.40.0/24 is directly connected, Vlan40
+C       10.20.50.0/24 is directly connected, Vlan50
+C       10.20.60.0/24 is directly connected, Vlan60
+C       10.20.70.0/24 is directly connected, Vlan70
+C       10.20.80.0/24 is directly connected, Vlan80
+C       10.20.90.0/24 is directly connected, Vlan90
+O       10.255.0.0/30 [110/65] via 10.255.2.5, 01:43:37, FastEthernet0/21
+O       10.255.1.0/30 [110/66] via 10.255.2.5, 01:43:37, FastEthernet0/21
+O       10.255.1.4/30 [110/66] via 10.255.2.5, 01:43:37, FastEthernet0/21
+O       10.255.2.0/30 [110/2] via 10.20.10.1, 01:43:37, Vlan10
+                      [110/2] via 10.20.20.1, 01:43:37, Vlan20
+                      [110/2] via 10.20.30.1, 01:43:37, Vlan30
+                      [110/2] via 10.20.40.1, 01:43:37, Vlan40
+                      [110/2] via 10.20.50.1, 01:43:37, Vlan50
+                      [110/2] via 10.20.60.1, 01:43:37, Vlan60
+                      [110/2] via 10.20.70.1, 01:43:37, Vlan70
+                      [110/2] via 10.20.80.1, 01:43:37, Vlan80
+                      [110/2] via 10.20.90.1, 01:43:37, Vlan90
+                      [110/2] via 10.255.2.5, 01:43:37, FastEthernet0/21
+C       10.255.2.4/30 is directly connected, FastEthernet0/21

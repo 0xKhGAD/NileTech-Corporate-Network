@@ -1,0 +1,21 @@
+# Centralized DHCP
+
+DHCP Server:
+Server0
+
+IP Address:
+10.10.60.10
+
+Location:
+Cairo - VLAN 60
+
+Role:
+Centralized DHCP server for both Cairo and Alexandria branches.
+
+Cairo:
+Clients receive IP addresses directly from the centralized DHCP server.
+
+Alexandria:
+Clients use DHCP Relay / ip helper-address to forward DHCP requests to:
+
+10.10.60.10

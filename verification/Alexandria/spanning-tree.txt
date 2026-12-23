@@ -1,0 +1,36 @@
+==================================================
+Alexandria - Rapid-PVST Verification
+==================================================
+
+--------------------------------------------------
+Device: MLS1-Alex
+--------------------------------------------------
+MLS1-Alex#show spanning-tree summary 
+Switch is in rapid-pvst mode
+Root bridge for: HR IT Finance sales Guest
+Extended system ID           is enabled
+Portfast Default             is disabled
+PortFast BPDU Guard Default  is disabled
+Portfast BPDU Filter Default is disabled
+Loopguard Default            is disabled
+EtherChannel misconfig guard is disabled
+UplinkFast                   is disabled
+BackboneFast                 is disabled
+Configured Pathcost method used is short
+
+Name                   Blocking Listening Learning Forwarding STP Active
+---------------------- -------- --------- -------- ---------- ----------
+VLAN0001                     3         0        0          4          7
+VLAN0010                     3         0        0          4          7
+VLAN0020                     3         0        0          4          7
+VLAN0030                     3         0        0          4          7
+VLAN0040                     3         0        0          4          7
+VLAN0050                     3         0        0          4          7
+VLAN0060                     3         0        0          4          7
+VLAN0070                     3         0        0          4          7
+VLAN0080                     3         0        0          4          7
+VLAN0090                     3         0        0          4          7
+VLAN0999                     3         0        0          4          7
+
+---------------------- -------- --------- -------- ---------- ----------
+11 vlans                    33         0        0         44         77

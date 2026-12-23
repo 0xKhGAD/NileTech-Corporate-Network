@@ -1,0 +1,51 @@
+==================================================
+Cairo - OSPF Verification
+==================================================
+
+--------------------------------------------------
+Device: Cairo-Router
+--------------------------------------------------
+Cairo-Router#show ip ospf neighbor 
+
+
+Neighbor ID     Pri   State           Dead Time   Address         Interface
+11.11.11.11       1   FULL/DR         00:00:32    10.255.1.2      GigabitEthernet0/0
+12.12.12.12       1   FULL/DR         00:00:32    10.255.1.6      GigabitEthernet0/1
+2.2.2.2           0   FULL/  -        00:00:39    10.255.0.2      Serial0/0/0
+
+
+--------------------------------------------------
+Device: MLS1-Cairo
+--------------------------------------------------
+MLS1-Cairo#show ip ospf neighbor 
+
+
+Neighbor ID     Pri   State           Dead Time   Address         Interface
+12.12.12.12       1   FULL/DR         00:00:30    10.10.10.2      Vlan10
+12.12.12.12       1   FULL/DR         00:00:30    10.10.20.2      Vlan20
+12.12.12.12       1   FULL/DR         00:00:30    10.10.30.2      Vlan30
+12.12.12.12       1   FULL/DR         00:00:30    10.10.40.2      Vlan40
+12.12.12.12       1   FULL/DR         00:00:30    10.10.50.2      Vlan50
+12.12.12.12       1   FULL/DR         00:00:30    10.10.60.2      Vlan60
+12.12.12.12       1   FULL/DR         00:00:30    10.10.70.2      Vlan70
+12.12.12.12       1   FULL/DR         00:00:30    10.10.80.2      Vlan80
+12.12.12.12       1   FULL/DR         00:00:39    10.10.90.2      Vlan90
+1.1.1.1           1   FULL/BDR        00:00:39    10.255.1.1      FastEthernet0/21
+
+--------------------------------------------------
+Device: MLS2-Cairo
+--------------------------------------------------
+MLS2-Cairo#show ip ospf neighbor
+
+
+Neighbor ID     Pri   State           Dead Time   Address         Interface
+1.1.1.1           1   FULL/BDR        00:00:34    10.255.1.5      FastEthernet0/21
+11.11.11.11       1   FULL/BDR        00:00:34    10.10.10.1      Vlan10
+11.11.11.11       1   FULL/BDR        00:00:34    10.10.20.1      Vlan20
+11.11.11.11       1   FULL/BDR        00:00:34    10.10.30.1      Vlan30
+11.11.11.11       1   FULL/BDR        00:00:34    10.10.40.1      Vlan40
+11.11.11.11       1   FULL/BDR        00:00:34    10.10.50.1      Vlan50
+11.11.11.11       1   FULL/BDR        00:00:34    10.10.60.1      Vlan60
+11.11.11.11       1   FULL/BDR        00:00:34    10.10.70.1      Vlan70
+11.11.11.11       1   FULL/BDR        00:00:34    10.10.80.1      Vlan80
+11.11.11.11       1   FULL/BDR        00:00:34    10.10.90.1      Vlan90

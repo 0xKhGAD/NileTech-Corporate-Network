@@ -1,0 +1,13 @@
+# HTTP
+
+HTTP Server:
+Server0
+
+IP Address:
+10.10.60.10
+
+Website:
+www.niletech.local
+
+Purpose:
+Provides the NileTech internal web service.

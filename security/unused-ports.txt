@@ -1,0 +1,24 @@
+# Unused Ports
+
+Purpose:
+Reduce the attack surface by disabling unused switch ports.
+
+Unused ports are:
+
+1. Assigned to VLAN 999
+2. Administratively shut down
+
+Example:
+
+interface range <unused-ports>
+ switchport mode access
+ switchport access vlan 999
+ shutdown
+
+VLAN 999 is used as an unused/parking VLAN.
+
+Security benefit:
+An unused physical port cannot be immediately used to access a production VLAN.
+
+Threat mitigated:
+Unauthorized physical access through unused switch ports.

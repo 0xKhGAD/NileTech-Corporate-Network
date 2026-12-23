@@ -1,0 +1,18 @@
+# DTP Hardening
+
+Purpose:
+Prevent unnecessary dynamic trunk negotiation on end-user access ports.
+
+Access port configuration:
+
+switchport mode access
+switchport nonegotiate
+
+This forces the port to remain an access port and disables DTP negotiation.
+
+The configuration is applied to active user/access ports.
+
+DTP hardening is not applied to shutdown ports or trunk links.
+
+Threat mitigated:
+Unauthorized trunk negotiation / DTP abuse.

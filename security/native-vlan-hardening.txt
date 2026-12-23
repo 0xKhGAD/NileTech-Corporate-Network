@@ -1,0 +1,27 @@
+# Native VLAN Hardening
+
+Purpose:
+Reduce the risk of VLAN hopping attacks on trunk links.
+
+Native VLAN:
+999
+
+Native VLAN 999 is configured on both ends of trunk links.
+
+Example:
+
+interface <trunk-interface>
+ switchport trunk native vlan 999
+
+For the MLS-to-MLS EtherChannel:
+
+interface port-channel 1
+ switchport trunk native vlan 999
+
+Important:
+Native VLAN hardening is used only on Layer 2 trunk links.
+
+Router-to-MLS routed interfaces are Layer 3 interfaces and are not configured with a native VLAN.
+
+Threat mitigated:
+VLAN hopping / Native VLAN attacks.

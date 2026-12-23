@@ -1,0 +1,18 @@
+# PortFast and BPDU Guard
+
+Purpose:
+Improve edge-port convergence and protect access ports against unexpected BPDUs.
+
+Global configuration:
+
+spanning-tree portfast default
+spanning-tree portfast bpduguard default
+
+PortFast:
+Allows end-device ports to transition to forwarding state quickly.
+
+BPDU Guard:
+Shuts down a PortFast-enabled port if it receives a BPDU.
+
+Threat mitigated:
+Rogue switch / Rogue BPDU / STP manipulation.
