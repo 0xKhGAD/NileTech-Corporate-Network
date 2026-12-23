@@ -86,6 +86,18 @@ Example management address:
 
 ![SSH Management](images/ssh.png)
 
+## Device Management
+
+SSH is configured on all network devices.
+
+| Credential | Value |
+|---|---|
+| Username | `admin` |
+| Password | `cisco` |
+| Enable Password | `cisco` |
+
+These credentials are used for lab/demo purposes only.
+
 ## Security
 
 The network implements multiple Layer 2 security mechanisms:
