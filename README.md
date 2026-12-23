@@ -125,4 +125,4 @@ Full device configurations are available in:
 
 The complete Cisco Packet Tracer project is available here:
 
-`topology.pkt`
+[Download the Cisco Packet Tracer project](topology.pkt)
